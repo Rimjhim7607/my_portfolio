@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rimjhim Gupta | My Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0b1020;
+      color: white;
+    }
+
+    .navbar {
+      background: rgba(10, 15, 35, .95);
+    }
+
+    .navbar-brand {
+      color: #5ee7ff !important;
+      font-weight: bold;
+      font-size: 25px;
+    }
+
+    .nav-link {
+      color: white !important;
+      margin: 0 8px;
+    }
+
+    .nav-link:hover { color: #5ee7ff !important; }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(135deg, #101b45, #512b81, #087e91);
+      padding-top: 90px;
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 6vw, 65px);
+      font-weight: 800;
+    }
+
+    .highlight { color: #62efff; }
+
+    .profile-img {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border: 7px solid #65eaff;
+      box-shadow: 0 0 35px #42dfff;
+    }
+
+    .section-title {
+      color: #65eaff;
+      font-weight: 800;
+      margin-bottom: 35px;
+    }
+
+    .glass-card {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 20px;
+      padding: 28px;
+      height: 100%;
+      transition: .3s;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-9px);
+      box-shadow: 0 10px 30px rgba(70,220,255,.2);
+      border-color: #65eaff;
+    }
+
+    .icon {
+      font-size: 38px;
+      color: #65eaff;
+    }
+
+    .skill-bar {
+      background: #29334d;
+      height: 10px;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .skill-progress {
+      height: 100%;
+      background: linear-gradient(90deg, #38d9ff, #a66bff);
+      border-radius: 20px;
+    }
+
+    .contact-section {
+      background: linear-gradient(135deg, #17234d, #38215d);
+    }
+
+    .btn-custom {
+      background: #65eaff;
+      color: #08101f;
+      border-radius: 30px;
+      padding: 12px 28px;
+      font-weight: bold;
+      border: none;
+    }
+
+    .btn-custom:hover {
+      background: white;
+      color: #111;
+    }
+
+    footer {
+      background: #070b16;
+      color: #aaa;
+    }
+
+    section { padding: 85px 0; }
+
+    @media(max-width: 768px) {
+      .profile-img {
+        width: 220px;
+        height: 220px;
+        margin-top: 35px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">RIMJHIM.</a>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#interests">Interests</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="row align-items-center text-center text-lg-start">
+
+      <div class="col-lg-7">
+        <p class="text-info fw-bold">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hello, I'm<br>
+          <span class="highlight">Rimjhim Gupta</span>
+        </h1>
+
+        <h3 class="mt-3">Student | ITI Computer Learner</h3>
+
+        <p class="text-white-50 mt-4">
+          I am a passionate learner who loves learning new things,
+          improving computer skills and building a bright future.
+        </p>
+
+        <a href="#about" class="btn btn-custom mt-3">Explore More</a>
+        <a href="#contact" class="btn btn-outline-light rounded-pill mt-3 ms-2 px-4">Contact Me</a>
+      </div>
+
+      <div class="col-lg-5 text-center">
+        <img src="../RIMJHIM.jpeg" class="profile-img rounded-circle"
+          alt="Rimjhim Gupta">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2 class="text-center section-title">ABOUT ME</h2>
+
+    <div class="row align-items-center g-4">
+      <div class="col-lg-5 text-center">
+        
+      </div>
+
+      <div class="col-lg-7">
+        <div class="glass-card">
+          <h3 class="highlight">Who Am I?</h3>
+          <p class="text-white-50 mt-3">
+            My name is Rimjhim Gupta. I am from Bela, Cholapur,
+            Varanasi, Uttar Pradesh. I am currently pursuing ITI
+            Computer. I enjoy learning computer technology and
+            developing my knowledge.
+          </p>
+          <p class="text-white-50">
+            My aim is to build a successful career and achieve
+            my goals through hard work and dedication.
+          </p>
+          <h5 class="mt-4">My Hobby: <span class="highlight">Playing Volleyball</span></h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" style="background:#10182e;">
+  <div class="container">
+    <h2 class="text-center section-title">MY EDUCATION</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="glass-card text-center">
+          <i class="bi bi-book icon"></i>
+          <h4 class="mt-3">10th</h4>
+          <h2 class="highlight">82.67%</h2>
+          <p class="text-white-50">GGIC Cholapur</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="glass-card text-center">
+          <i class="bi bi-mortarboard icon"></i>
+          <h4 class="mt-3">12th</h4>
+          <h2 class="highlight">68%</h2>
+          <p class="text-white-50">Science - Biology</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="glass-card text-center">
+          <i class="bi bi-laptop icon"></i>
+          <h4 class="mt-3">ITI Computer</h4>
+          <h2 class="highlight">Pursuing</h2>
+          <p class="text-white-50">Computer Education</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <h2 class="text-center section-title">MY SKILLS</h2>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="glass-card">
+          <h5><i class="bi bi-code-slash icon"></i> HTML</h5>
+          <div class="skill-bar mt-3">
+            <div class="skill-progress" style="width:65%"></div>
+          </div>
+
+          <h5 class="mt-4"><i class="bi bi-palette icon"></i> CSS</h5>
+          <div class="skill-bar mt-3">
+            <div class="skill-progress" style="width:55%"></div>
+          </div>
+
+          <h5 class="mt-4"><i class="bi bi-bootstrap icon"></i> Bootstrap</h5>
+          <div class="skill-bar mt-3">
+            <div class="skill-progress" style="width:50%"></div>
+          </div>
+
+          <h5 class="mt-4"><i class="bi bi-pc-display icon"></i> Basic Computer</h5>
+          <div class="skill-bar mt-3">
+            <div class="skill-progress" style="width:70%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="glass-card">
+          <h3 class="highlight">My Strengths</h3>
+          <p class="mt-4"><i class="bi bi-check-circle-fill text-info"></i> Quick Learner</p>
+          <p><i class="bi bi-check-circle-fill text-info"></i> Hard Working</p>
+          <p><i class="bi bi-check-circle-fill text-info"></i> Positive Thinking</p>
+          <p><i class="bi bi-check-circle-fill text-info"></i> Self Confidence</p>
+          <p><i class="bi bi-check-circle-fill text-info"></i> Team Work</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section id="interests" style="background:#10182e;">
+  <div class="container">
+    <h2 class="text-center section-title">MY INTERESTS</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="glass-card text-center">
+          <i class="bi bi-lightbulb icon"></i>
+          <h4 class="mt-3">Learning</h4>
+          <p class="text-white-50">Always excited to learn something new.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="glass-card text-center">
+          <i class="bi bi-journal-bookmark icon"></i>
+          <h4 class="mt-3">Study</h4>
+          <p class="text-white-50">I love studying and gaining knowledge.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="glass-card text-center">
+          <i class="bi bi-controller icon"></i>
+          <h4 class="mt-3">Games</h4>
+          <p class="text-white-50">I enjoy playing games and sports.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="text-info fw-bold">LET'S CONNECT</p>
+      <h2 class="section-title mb-3">CONTACT ME</h2>
+      
+      <p class="text-white-50">Thank you for visiting my portfolio!</p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4">
+        <div class="glass-card text-center">
+          <i class="bi bi-geo-alt icon"></i>
+          <h5 class="mt-3">Address</h5>
+          <p class="text-white-50">Bela, Cholapur, Varanasi, UP</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="glass-card text-center">
+          <i class="bi bi-envelope icon"></i>
+          <h5 class="mt-3">Email</h5>
+          <a href="mailto:avi76075@gmaile.com" class="text-info text-break">
+            avi76075@gmaile.com
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="glass-card text-center">
+          <i class="bi bi-telephone icon"></i>
+          <h5 class="mt-3">Phone</h5>
+          <a href="tel:7607508845" class="text-info">
+            7607508845
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-4">
+  <p class="mb-1">Designed with ❤️ by Rimjhim Gupta</p>
+  <small>© 2026 All Rights Reserved</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
